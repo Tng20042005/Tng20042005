@@ -2,7 +2,7 @@
 
 # Mai Minh Tùng
 
-### AI Researcher · LLM Systems · High-Performance Computing
+### AI Researcher · Agentic AI · LLM Systems · High-Performance Computing
 
 **Artificial Intelligence Resident @ Qualcomm**  
 **Researcher @ High Performance Computing Laboratory (HPC Lab), VNU-UET**
@@ -11,121 +11,78 @@
 
 </div>
 
-My work focuses on building **efficient and scalable systems for Large Language Models**, with interests spanning distributed inference, retrieval-augmented generation, and Mixture-of-Experts optimization.
+---
 
-</div>
+## 👨‍💻 About Me
+
+My research focuses on **Agentic AI, Multi-Agent Systems, and Distributed LLM Inference**, with a broader interest in high-performance computing and AI systems optimization.
+
+Passionate about advancing AI research and building intelligent, efficient, and scalable AI systems.
+
+---
+
+## 🏢 GitHub Organizations
+
+| Organization | Research & Development Focus |
+| :--- | :--- |
+| 🏆 [AI Competition Hub](https://github.com/AI-Competition-Hub) | AI competitions and competitive machine learning |
+| 🔬 [Compute Systems Lab](https://github.com/Compute-Systems-Lab) | High-Performance Computing, LLM Systems, and Distributed Inference Research |
 
 ---
 
 ## 🔬 Current Research
 
-### 🚀 MorpheusServe — Dynamic LLM Serving
-
-Researching **dynamic parallelism for multi-GPU LLM inference**, with a focus on runtime topology adaptation between:
-
-**Tensor Parallelism (TP) ↔ Data Parallelism (DP)**
-
-Current topics include:
-
-* Dynamic TP ↔ DP topology morphing
-* Runtime reconfiguration with minimal switching overhead
-* KV-cache preservation across topology changes
-* Adaptive serving under dynamic and bursty workloads
-* Latency-throughput optimization
-* Multi-GPU inference and GPU-aware scheduling
-* Efficient LLM serving with **vLLM**
-
----
-
-### 🧠 Mixture-of-Experts Systems
-
-Researching **expert prediction and GPU-constrained expert offloading for Mixture-of-Experts (MoE) models**.
-
-The goal is to predict which experts will be activated before execution and use this information to improve expert placement and offloading decisions when GPU memory is limited.
-
-Research topics include:
-
-* MoE expert activation prediction
-* Expert access-pattern modeling
-* GPU-constrained expert placement
-* CPU ↔ GPU expert offloading
-* Expert prefetching
-* Reducing expert-loading latency
-* Memory-efficient MoE inference
-* GPU utilization optimization
-
----
-
-### 🔎 Retrieval-Augmented Generation
-
-Building and researching **Retrieval-Augmented Generation (RAG)** systems for knowledge-intensive LLM applications.
-
-Areas of interest include:
-
-* Document retrieval
-* Embedding-based search
-* Vector databases
-* Retrieval pipelines
-* Context construction and ranking
-* LLM grounding
-* Efficient RAG inference
-* Domain-specific knowledge systems
+- **Agentic AI & Multi-Agent Systems**
+- **Distributed LLM Inference**
+- **Dynamic LLM Serving**
+- **Mixture-of-Experts Systems**
+- **Retrieval-Augmented Generation**
+- **High-Performance AI Systems**
+- **Inference Optimization & Acceleration**
 
 ---
 
 ## 🧩 Research Interests
 
-`LLM Systems` · `High-Performance Computing` · `Distributed Systems`
+`Agentic AI` · `Multi-Agent Systems` · `LLM Systems`
 
-`LLM Serving` · `Mixture-of-Experts` · `Retrieval-Augmented Generation`
+`High-Performance Computing` · `Distributed Systems`
 
-`GPU Computing` · `Efficient Inference` · `Parallel Computing`
+`LLM Serving` · `Mixture-of-Experts` · `RAG`
 
-`Model Offloading` · `Scheduling` · `CUDA` · `vLLM`
+`GPU Computing` · `Parallel Computing` · `Efficient Inference`
+
+`Memory Optimization` · `Model Offloading` · `Resource Scheduling`
 
 ---
 
 ## 🛠 Technical Stack
 
-### Languages
+### Programming Languages
 
 `Python` · `C++` · `SQL` · `Bash`
 
-### AI & LLM Systems
+### Deep Learning & AI
 
-`PyTorch` · `Transformers` · `vLLM` · `RAG` · `MoE`
+`PyTorch` · `TensorFlow` · `Hugging Face Transformers`
 
-### GPU & HPC
+### LLM Inference & Serving
 
-`CUDA` · `NVIDIA GPUs` · `Tensor Parallelism` · `Data Parallelism`
+`vLLM` · `SGLang` · `MAX` · `TensorRT-LLM`
 
-### Infrastructure
+### GPU Computing & Optimization
 
-`Linux` · `Docker` · `Git`
+`CUDA` · `Triton` · `NVIDIA GPUs`
 
----
+### Distributed & Parallel Computing
 
-## ⚡ What I'm Currently Working On
+`Tensor Parallelism` · `Data Parallelism`
 
-```text
-LLM Serving
-├── Dynamic TP ↔ DP topology morphing
-├── Multi-GPU scheduling
-├── KV-cache preservation
-└── Workload-aware parallelism
+`Expert Parallelism` · `Distributed Inference`
 
-Mixture-of-Experts
-├── Expert prediction
-├── Expert prefetching
-├── GPU-constrained placement
-└── CPU ↔ GPU expert offloading
+### Infrastructure & Development
 
-Retrieval-Augmented Generation
-├── Retrieval pipelines
-├── Vector search
-├── Context construction
-└── LLM grounding
-```
+`Linux` · `Docker` · `Git` · `GitHub`
 
 ---
 
@@ -140,8 +97,8 @@ Retrieval-Augmented Generation
 
 <div align="center">
 
-### Building efficient systems for large-scale AI.
+### Building intelligent and efficient systems for large-scale AI.
 
-**LLM Systems · HPC · MoE · RAG · Distributed Inference**
+**Agentic AI · LLM Systems · Distributed Inference · HPC**
 
 </div>
