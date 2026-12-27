@@ -101,15 +101,11 @@ AI research and system-level performance engineering.
 
 ---
 
-## GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tng20042005&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tng20042005&layout=compact&hide_border=true&theme=github_dark" />
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tng20042005&theme=github-dark&hide_border=true&area=true" />
+[![GitHub Streak](https://streak-stats.demolab.com?user=Tng20042005&theme=github-dark-blue&hide_border=true)](https://github.com/Tng20042005)
 
 </div>
 
